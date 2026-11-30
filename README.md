@@ -166,4 +166,5 @@ npm run lint    # menjalankan pemeriksaan lint
 - Jangan commit file `.env` ke repository.
 - Gunakan `JWT_SECRET` yang panjang, acak, dan tidak dibagikan.
 - Token JWT disimpan di `localStorage` frontend dan otomatis dikirim oleh interceptor Axios.
+- Token JWT yang diterbitkan backend berlaku selama 24 jam.
 - Jika token kedaluwarsa atau tidak valid, frontend akan menghapus token tersebut dan pengguna perlu login kembali.
